@@ -16,3 +16,4 @@ jobs:
         with:
           otzaria-user: ${{ secrets.OTZARIA_USER }}
           otzaria-password: ${{ secrets.OTZARIA_PASSWORD }}
+          reports-consent: 'true'
