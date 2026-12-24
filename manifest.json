@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "com.community.study-calculator",
   "name": "מחשבון לימוד",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "description": "חלוקת ספר או כמה ספרים לפי תאריך סיום: לוח לימוד יומי, סימון מה שנלמד וחלוקה מחדש של מה שדולג.",
   "author": "Rivka-Or",
   "stability": "beta",
