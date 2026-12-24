@@ -17,4 +17,5 @@ jobs:
           otzaria-user: ${{ secrets.OTZARIA_USER }}
           otzaria-password: ${{ secrets.OTZARIA_PASSWORD }}
           reports-consent: 'true'
-          screenshots: screenshots/main.png
+          screenshots: screenshots/main.png, screenshots/new-plan.png
+          update-screenshots: 'true'
